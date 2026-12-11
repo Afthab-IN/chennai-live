@@ -1,0 +1,1610 @@
+{
+  "counts": {
+    "OSM buildings": 413615,
+    "OSM buildings with levels": 9207,
+    "OSM buildings with height": 112,
+    "roads km: motorways and trunks": 854.0,
+    "roads km: primary and secondary": 2896.0,
+    "roads km: tertiary and residential": 26046.0,
+    "roads km: service and tracks": 4880.0,
+    "roads km: paths and footways": 347.0,
+    "road km on bridges (flyovers)": 326.5,
+    "rail km (rail)": 1350.0,
+    "rail km (metro, subway or light rail)": 185.0,
+    "rail km under construction": 222.0,
+    "railway stations": 192,
+    "water area km2": 366.5,
+    "parks and gardens km2": 4.0,
+    "forest and wood km2": 228.7,
+    "farmland km2": 88.0,
+    "beach km2": 2.24,
+    "temples, churches and mosques (mapped)": 1981,
+    "schools and colleges": 1102,
+    "hospitals and clinics": 1799,
+    "trees (mapped)": 1805,
+    "street lamps (mapped)": 1865,
+    "traffic signals (mapped)": 492,
+    "bus stops (mapped)": 1238,
+    "named places (points and areas)": 23324,
+    "place=city": 4,
+    "place=town": 34,
+    "place=suburb": 333,
+    "place=neighbourhood": 520,
+    "place=village": 548,
+    "place=hamlet": 68,
+    "merged buildings: google": 1860585,
+    "merged buildings: osm": 413469,
+    "merged buildings: microsoft": 260177,
+    "buildings with a Google 2.5D height": 1622693
+  },
+  "landmarks": [
+    {
+      "key": "chepauk_stadium",
+      "title": "MA Chidambaram Stadium",
+      "reused": true,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "r60961",
+      "name": "MA Chidambaram Stadium",
+      "name_ta": "எம்.ஏ.சிதம்பரம் ஸ்டேடியம்",
+      "distance_m": 84,
+      "area_m2": 19451,
+      "kind": "area",
+      "lon": 80.27843,
+      "lat": 13.062752,
+      "tags": {
+        "building": "yes",
+        "leisure": "stadium",
+        "wikidata": "Q1188061",
+        "wikipedia": "en:M. A. Chidambaram Stadium"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "lighthouse",
+      "title": "Chennai Lighthouse (Marina)",
+      "reused": true,
+      "found": true,
+      "candidates": 5,
+      "pinned": true,
+      "osm": "w211436935",
+      "name": "Chennai Lighthouse",
+      "name_ta": "",
+      "distance_m": 7,
+      "area_m2": 78,
+      "kind": "area",
+      "lon": 80.279452,
+      "lat": 13.039741,
+      "tags": {
+        "alt_name": "Chennai Marina Lighthouse",
+        "building:part": "yes",
+        "height": "45.72",
+        "man_made": "lighthouse",
+        "old_name": "Madras Lighthouse",
+        "wikidata": "Q6546309",
+        "wikipedia": "en:Chennai Lighthouse (1977)"
+      },
+      "alternatives": [
+        {
+          "osm": "w1552618806",
+          "name": "Chennai Lighthouse",
+          "d": 9
+        },
+        {
+          "osm": "w1552618807",
+          "name": "Chennai Lighthouse Museum",
+          "d": 5
+        },
+        {
+          "osm": "n7016742491",
+          "name": "Chennai Marina Lighthouse",
+          "d": 12
+        },
+        {
+          "osm": "n13730065770",
+          "name": "Chennai Lighthouse Ticket Counter",
+          "d": 29
+        }
+      ]
+    },
+    {
+      "key": "lic_building",
+      "title": "LIC Building",
+      "reused": true,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "w1110170916",
+      "name": "Life Insurance Corporation",
+      "name_ta": "",
+      "distance_m": 1,
+      "area_m2": 969,
+      "kind": "area",
+      "lon": 80.266092,
+      "lat": 13.064196,
+      "tags": {
+        "brand": "Life Insurance Corporation",
+        "building": "yes",
+        "building:levels": "12",
+        "office": "insurance",
+        "short_name": "LIC"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "chennai_central",
+      "title": "Chennai Central",
+      "reused": true,
+      "found": true,
+      "candidates": 44,
+      "pinned": true,
+      "osm": "w217845073",
+      "name": "Chennai Central",
+      "name_ta": "சென்னை சென்ட்ரல",
+      "distance_m": 436,
+      "area_m2": 198122,
+      "kind": "area",
+      "lon": 80.274858,
+      "lat": 13.086551,
+      "tags": {
+        "alt_name": "Chennai Moore Market",
+        "area": "yes",
+        "operator": "Southern Railway",
+        "public_transport": "station",
+        "railway": "station",
+        "ref": "MAS"
+      },
+      "building": "w214739119",
+      "alternatives": [
+        {
+          "osm": "w83075001",
+          "name": "Chennai Central Tower",
+          "d": 266
+        },
+        {
+          "osm": "w125234691",
+          "name": "Central Station Bus Terminus",
+          "d": 75
+        },
+        {
+          "osm": "w29187240",
+          "name": "Chennai Central RMS",
+          "d": 109
+        },
+        {
+          "osm": "w1155176831",
+          "name": "Modern Central Lodge",
+          "d": 153
+        },
+        {
+          "osm": "w1155176830",
+          "name": "Central Lodge Deluxe",
+          "d": 146
+        }
+      ]
+    },
+    {
+      "key": "nehru_stadium",
+      "title": "Jawaharlal Nehru Stadium",
+      "reused": true,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "w1241304916",
+      "name": "Jawaharlal Nehru Stadium",
+      "name_ta": "",
+      "distance_m": 5,
+      "area_m2": 39669,
+      "kind": "area",
+      "lon": 80.271664,
+      "lat": 13.085534,
+      "tags": {
+        "leisure": "stadium"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "marina_beach",
+      "title": "Marina Beach",
+      "reused": true,
+      "found": true,
+      "candidates": 5,
+      "pinned": true,
+      "osm": "w22902280",
+      "name": "Marina Beach",
+      "name_ta": "மறீனா கடற்கரை",
+      "distance_m": 178,
+      "area_m2": 917491,
+      "kind": "area",
+      "lon": 80.283311,
+      "lat": 13.053275,
+      "tags": {
+        "natural": "beach",
+        "wikidata": "Q673659",
+        "wikipedia": "en:Marina Beach"
+      },
+      "alternatives": [
+        {
+          "osm": "w1080629454",
+          "name": "Marina Beach Market",
+          "d": 1169
+        },
+        {
+          "osm": "w1130782013",
+          "name": "Marina Beach First Aid Centre",
+          "d": 427
+        },
+        {
+          "osm": "n12137617372",
+          "name": "Marina Beach,Chennai",
+          "d": 182
+        },
+        {
+          "osm": "w31898960",
+          "name": "Marina Beach Road",
+          "d": 500
+        }
+      ]
+    },
+    {
+      "key": "fort_st_george",
+      "title": "Fort St George",
+      "reused": true,
+      "found": true,
+      "candidates": 2,
+      "pinned": false,
+      "osm": "w1178009706",
+      "name": "Fort St. George",
+      "name_ta": "புனித ஜார்ஜ் கோட்டை",
+      "distance_m": 31,
+      "area_m2": 601211,
+      "kind": "area",
+      "lon": 80.284669,
+      "lat": 13.079862,
+      "tags": {
+        "addr:city": "Chennai",
+        "historic": "castle",
+        "landuse": "military",
+        "military": "base",
+        "old_name": "White Town",
+        "tourism": "attraction",
+        "wikidata": "Q1438739",
+        "wikipedia": "en:Fort St. George, India"
+      },
+      "alternatives": [
+        {
+          "osm": "w1089790865",
+          "name": "Fort St. George Museum",
+          "d": 313
+        }
+      ]
+    },
+    {
+      "key": "napier_bridge",
+      "title": "Napier Bridge",
+      "reused": true,
+      "found": true,
+      "candidates": 4,
+      "pinned": true,
+      "osm": "w28295242",
+      "name": "Napier Bridge",
+      "name_ta": "நேப்பியர் பாலம்",
+      "distance_m": 303,
+      "area_m2": 0,
+      "kind": "line",
+      "lon": 80.284396,
+      "lat": 13.068784,
+      "tags": {
+        "bridge": "yes",
+        "highway": "primary",
+        "layer": "1",
+        "oneway": "yes"
+      },
+      "building": "w1080629434",
+      "alternatives": [
+        {
+          "osm": "w1080629434",
+          "name": "Napier Bridge",
+          "d": 304
+        },
+        {
+          "osm": "n9983146275",
+          "name": "Napier Bridge Lightning Rod",
+          "d": 231
+        },
+        {
+          "osm": "w24888589",
+          "name": "Napier Bridge",
+          "d": 309
+        }
+      ]
+    },
+    {
+      "key": "high_court",
+      "title": "Madras High Court",
+      "reused": true,
+      "found": true,
+      "candidates": 15,
+      "pinned": true,
+      "osm": "w34326333",
+      "name": "Madras High Court",
+      "name_ta": "சென்னை உயர் நீதிமன்றம்",
+      "distance_m": 22,
+      "area_m2": 125338,
+      "kind": "area",
+      "lon": 80.287795,
+      "lat": 13.086971,
+      "tags": {
+        "amenity": "courthouse",
+        "wikidata": "Q502531",
+        "wikipedia": "en:Madras High Court"
+      },
+      "building": "w369960494",
+      "alternatives": [
+        {
+          "osm": "w369960494",
+          "name": "Block-A Main Building",
+          "d": 103
+        },
+        {
+          "osm": "w1122111818",
+          "name": "High Court Substation",
+          "d": 264
+        },
+        {
+          "osm": "w1104067952",
+          "name": "Madras High Court Museum",
+          "d": 182
+        },
+        {
+          "osm": "w1188619707",
+          "name": "High Court Library",
+          "d": 57
+        }
+      ]
+    },
+    {
+      "key": "ripon_building",
+      "title": "Ripon Building",
+      "reused": true,
+      "found": true,
+      "candidates": 4,
+      "pinned": false,
+      "osm": "r60184",
+      "name": "Ripon Building - Greater Chennai Corporation",
+      "name_ta": "",
+      "distance_m": 142,
+      "area_m2": 3287,
+      "kind": "area",
+      "lon": 80.271828,
+      "lat": 13.081896,
+      "tags": {
+        "amenity": "townhall",
+        "building": "yes",
+        "building:colour": "white",
+        "building:levels": "3",
+        "building:material": "brick",
+        "roof:colour": "red",
+        "roof:shape": "hipped"
+      },
+      "alternatives": [
+        {
+          "osm": "n966544114",
+          "name": "Ripon Building",
+          "d": 45
+        },
+        {
+          "osm": "n303284248",
+          "name": "Ripon Building",
+          "d": 140
+        },
+        {
+          "osm": "n10200998178",
+          "name": "George Frederick Samuel Robinson, 1st Marquess of Ripon",
+          "d": 202
+        }
+      ]
+    },
+    {
+      "key": "chepauk_palace",
+      "title": "Chepauk Palace",
+      "reused": true,
+      "found": true,
+      "candidates": 3,
+      "pinned": false,
+      "osm": "r14377429",
+      "name": "Chepauk Palace",
+      "name_ta": "",
+      "distance_m": 291,
+      "area_m2": 7586,
+      "kind": "area",
+      "lon": 80.281607,
+      "lat": 13.064062,
+      "tags": {
+        "building": "yes",
+        "historic": "castle",
+        "wikidata": "Q5091701"
+      },
+      "alternatives": [
+        {
+          "osm": "w31897161",
+          "name": "Chepauk Palace (South)",
+          "d": 219
+        },
+        {
+          "osm": "w31897159",
+          "name": "Chepauk Palace (North)",
+          "d": 291
+        }
+      ]
+    },
+    {
+      "key": "presidency_college",
+      "title": "Presidency College",
+      "reused": true,
+      "found": true,
+      "candidates": 0,
+      "pinned": true,
+      "osm": "r14377740",
+      "name": "Presidency College, Chennai",
+      "name_ta": "மாநிலக் கல்லூரி, சென்னை",
+      "distance_m": 845,
+      "area_m2": 112665,
+      "kind": "area",
+      "lon": 80.281383,
+      "lat": 13.059021,
+      "tags": {
+        "amenity": "college",
+        "wikidata": "Q3276757",
+        "wikipedia": "en:Presidency College, Chennai"
+      },
+      "building": "w31900265",
+      "alternatives": []
+    },
+    {
+      "key": "senate_house",
+      "title": "Senate House",
+      "reused": true,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "w23894473",
+      "name": "Senate House",
+      "name_ta": "",
+      "distance_m": 224,
+      "area_m2": 2946,
+      "kind": "area",
+      "lon": 80.282923,
+      "lat": 13.065089,
+      "tags": {
+        "building": "yes",
+        "wikidata": "Q7450007",
+        "wikipedia": "en:Senate House (University of Madras)"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "pwd_building",
+      "title": "PWD building",
+      "reused": true,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "w31897155",
+      "name": "Public Works Department",
+      "name_ta": "",
+      "distance_m": 7,
+      "area_m2": 9171,
+      "kind": "area",
+      "lon": 80.282062,
+      "lat": 13.061851,
+      "tags": {
+        "building": "yes",
+        "historic": "building",
+        "office": "government"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "st_marys_church",
+      "title": "St Mary's Church (Fort)",
+      "reused": true,
+      "found": true,
+      "candidates": 2,
+      "pinned": false,
+      "osm": "w28746263",
+      "name": "St. Mary's Church",
+      "name_ta": "",
+      "distance_m": 4,
+      "area_m2": 758,
+      "kind": "area",
+      "lon": 80.286669,
+      "lat": 13.078774,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "denomination": "protestant",
+        "religion": "christian"
+      },
+      "alternatives": [
+        {
+          "osm": "w1090989223",
+          "name": "St. Marys Church Room",
+          "d": 53
+        }
+      ]
+    },
+    {
+      "key": "kapaleeshwarar_temple",
+      "title": "Kapaleeshwarar Temple",
+      "reused": false,
+      "found": true,
+      "candidates": 7,
+      "pinned": true,
+      "osm": "r21203725",
+      "name": "Kapaleeshwarar Temple",
+      "name_ta": "கபாலீசுவரர் கோயில்",
+      "distance_m": 120,
+      "area_m2": 32918,
+      "kind": "area",
+      "lon": 80.268696,
+      "lat": 13.033434,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "shaivism",
+        "landuse": "religious",
+        "layer": "1",
+        "religion": "hindu",
+        "wikidata": "Q1587164",
+        "wikipedia": "en:Kapaleeshwarar Temple"
+      },
+      "alternatives": [
+        {
+          "osm": "w24270420",
+          "name": "Kapaleeshwara Koil Kulam",
+          "d": 120
+        },
+        {
+          "osm": "w1548155931",
+          "name": "Kapaleeshwarar Temple complex",
+          "d": 33
+        },
+        {
+          "osm": "w208567688",
+          "name": "Mylapore Kapaleeshwarar Temple Tank",
+          "d": 124
+        },
+        {
+          "osm": "n3216997832",
+          "name": "Kapaleeshwar Temple",
+          "d": 180
+        }
+      ]
+    },
+    {
+      "key": "parthasarathy_temple",
+      "title": "Parthasarathy Temple",
+      "reused": false,
+      "found": true,
+      "candidates": 5,
+      "pinned": true,
+      "osm": "r5492630",
+      "name": "Arulmigu Parthasarathy Swamy Temple",
+      "name_ta": "அருள்மிகு பார்த்தசாரதி சுவாமி திருக்கோயில்",
+      "distance_m": 45,
+      "area_m2": 478,
+      "kind": "area",
+      "lon": 80.276243,
+      "lat": 13.054023,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "temple",
+        "denomination": "vaishnavism",
+        "layer": "1",
+        "religion": "hindu"
+      },
+      "alternatives": [
+        {
+          "osm": "w1551717158",
+          "name": "Parthasarathy Temple Pond",
+          "d": 152
+        },
+        {
+          "osm": "w1080608337",
+          "name": "Sri Parthasarathy Koil",
+          "d": 31
+        },
+        {
+          "osm": "n7823415088",
+          "name": "Sri Parthasarathy Hospital",
+          "d": 149
+        },
+        {
+          "osm": "w23901294",
+          "name": "Parthasarathyswamy Street",
+          "d": 312
+        }
+      ]
+    },
+    {
+      "key": "vadapalani_murugan",
+      "title": "Vadapalani Murugan Temple",
+      "reused": false,
+      "found": true,
+      "candidates": 8,
+      "pinned": true,
+      "osm": "r21203750",
+      "name": "Vadapalani Murugan Temple",
+      "name_ta": "அருள்மிகு வடபழநி ஆண்டவர் திருக்கோயில்",
+      "distance_m": 259,
+      "area_m2": 9869,
+      "kind": "area",
+      "lon": 80.214264,
+      "lat": 13.052985,
+      "tags": {
+        "amenity": "place_of_worship",
+        "landuse": "religious",
+        "religion": "hindu",
+        "wikidata": "Q16902435",
+        "wikipedia": "en:Vadapalani Andavar Temple"
+      },
+      "alternatives": [
+        {
+          "osm": "w27771427",
+          "name": "Vadapalani Murugan Temple complex",
+          "d": 193
+        },
+        {
+          "osm": "w27771449",
+          "name": "Vadapalani Murugan Temple Pond",
+          "d": 259
+        },
+        {
+          "osm": "n14074374538",
+          "name": "Vadapalani",
+          "d": 95
+        },
+        {
+          "osm": "n12615327768",
+          "name": "Arulmigu Vadapalani Murugan Temple",
+          "d": 193
+        }
+      ]
+    },
+    {
+      "key": "ashtalakshmi_temple",
+      "title": "Ashtalakshmi Temple",
+      "reused": false,
+      "found": true,
+      "candidates": 0,
+      "pinned": true,
+      "osm": "w29047216",
+      "name": "Ashtalakshmi Temple",
+      "name_ta": "அஷ்டலெட்சுமி கோயில்",
+      "distance_m": 697,
+      "area_m2": 2861,
+      "kind": "area",
+      "lon": 80.270367,
+      "lat": 12.992552,
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "hindu",
+        "wikidata": "Q4805940",
+        "wikipedia": "en:Ashtalakshmi Temple, Chennai"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "santhome_basilica",
+      "title": "San Thome Basilica",
+      "reused": false,
+      "found": true,
+      "candidates": 6,
+      "pinned": true,
+      "osm": "w1115403900",
+      "name": "St. Thomas Cathedral Basilica",
+      "name_ta": "சென்னை சாந்தோம் பேராலயம்",
+      "distance_m": 2,
+      "area_m2": 1544,
+      "kind": "area",
+      "lon": 80.277785,
+      "lat": 13.033589,
+      "tags": {
+        "addr:city": "Chennai",
+        "addr:district": "Santhome",
+        "alt_name": "Santhome Church",
+        "amenity": "place_of_worship",
+        "building": "church",
+        "building:levels": "2",
+        "denomination": "catholic",
+        "official_name": "National Shrine of St Thomas Basilica",
+        "religion": "christian",
+        "wikidata": "Q733577",
+        "wikipedia": "cs:Bazilika svatého Tomáše (Čennaí)"
+      },
+      "alternatives": [
+        {
+          "osm": "w24270517",
+          "name": "Santhome HSS",
+          "d": 199
+        },
+        {
+          "osm": "n10201022791",
+          "name": "St Thomas Cathedral Basilica Cross",
+          "d": 33
+        },
+        {
+          "osm": "w1149956016",
+          "name": "Santhome High Road",
+          "d": 90
+        },
+        {
+          "osm": "w1361398733",
+          "name": "Santhome High Road",
+          "d": 284
+        }
+      ]
+    },
+    {
+      "key": "valluvar_kottam",
+      "title": "Valluvar Kottam",
+      "reused": false,
+      "found": true,
+      "candidates": 11,
+      "pinned": true,
+      "osm": "w209535268",
+      "name": "Valluvar Kottam",
+      "name_ta": "வள்ளுவர் கோட்டம்",
+      "distance_m": 460,
+      "area_m2": 24194,
+      "kind": "area",
+      "lon": 80.241827,
+      "lat": 13.054076,
+      "tags": {
+        "tourism": "attraction",
+        "wikidata": "Q2509435",
+        "wikipedia": "en:Valluvar Kottam"
+      },
+      "alternatives": [
+        {
+          "osm": "w209535272",
+          "name": "Valluvar Kottam Conference Hall",
+          "d": 493
+        },
+        {
+          "osm": "w1266754860",
+          "name": "Valluvar Kottam High Road",
+          "d": 271
+        },
+        {
+          "osm": "w1364423150",
+          "name": "Valluvar Kottam High Road",
+          "d": 289
+        },
+        {
+          "osm": "w1327451020",
+          "name": "Valluvar Kottam High Road",
+          "d": 298
+        }
+      ]
+    },
+    {
+      "key": "egmore_station",
+      "title": "Chennai Egmore station",
+      "reused": false,
+      "found": true,
+      "candidates": 18,
+      "pinned": true,
+      "osm": "w209558571",
+      "name": "Chennai Egmore",
+      "name_ta": "",
+      "distance_m": 40,
+      "area_m2": 100941,
+      "kind": "area",
+      "lon": 80.261169,
+      "lat": 13.078358,
+      "tags": {
+        "landuse": "railway",
+        "ref": "MS",
+        "wikidata": "Q3536643",
+        "wikipedia": "en:Egmore Railway Station"
+      },
+      "alternatives": [
+        {
+          "osm": "w209613869",
+          "name": "Egmore Loco Shed",
+          "d": 279
+        },
+        {
+          "osm": "w209562041",
+          "name": "Egmore Railway Station",
+          "d": 230
+        },
+        {
+          "osm": "n5275790188",
+          "name": "Chennai Egmore",
+          "d": 28
+        },
+        {
+          "osm": "n2481259038",
+          "name": "Chennai Egmore",
+          "d": 35
+        }
+      ]
+    },
+    {
+      "key": "government_museum",
+      "title": "Government Museum, Egmore",
+      "reused": false,
+      "found": true,
+      "candidates": 3,
+      "pinned": true,
+      "osm": "w1510447381",
+      "name": "Egmore Government Museum",
+      "name_ta": "",
+      "distance_m": 272,
+      "area_m2": 63908,
+      "kind": "area",
+      "lon": 80.257117,
+      "lat": 13.070657,
+      "tags": {
+        "tourism": "museum"
+      },
+      "alternatives": [
+        {
+          "osm": "w1126975457",
+          "name": "Chennai Government Museum",
+          "d": 305
+        },
+        {
+          "osm": "w1126975439",
+          "name": "Egmore Government Museum Ticket Office",
+          "d": 195
+        }
+      ]
+    },
+    {
+      "key": "anna_centenary_library",
+      "title": "Anna Centenary Library",
+      "reused": false,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "w1128434720",
+      "name": "Anna Centenary Library",
+      "name_ta": "அண்ணா நூற்றாண்டு நூலகம்",
+      "distance_m": 43,
+      "area_m2": 9650,
+      "kind": "area",
+      "lon": 80.239783,
+      "lat": 13.017026,
+      "tags": {
+        "amenity": "library",
+        "building": "yes",
+        "building:levels": "9"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "gandhi_mandapam",
+      "title": "Gandhi Mandapam",
+      "reused": false,
+      "found": true,
+      "candidates": 13,
+      "pinned": true,
+      "osm": "n312011819",
+      "name": "Gandhi Mandapam",
+      "name_ta": "காந்தி மண்டபம்",
+      "distance_m": 284,
+      "area_m2": 0,
+      "kind": "point",
+      "lon": 80.237406,
+      "lat": 13.006503,
+      "tags": {
+        "amenity": "theatre",
+        "wikidata": "Q5520701",
+        "wikipedia": "en:Gandhi Mandapam (Chennai)"
+      },
+      "alternatives": [
+        {
+          "osm": "w1296343868",
+          "name": "Gandhi Mandapam Flyover",
+          "d": 191
+        },
+        {
+          "osm": "w1313420888",
+          "name": "Gandhi Mandapam Flyover",
+          "d": 216
+        },
+        {
+          "osm": "n3263003853",
+          "name": "Gandhi Mandapam",
+          "d": 226
+        },
+        {
+          "osm": "w1039298143",
+          "name": "Gandhi Mandapam Flyover",
+          "d": 250
+        }
+      ]
+    },
+    {
+      "key": "marina_memorials",
+      "title": "Marina memorials (Anna, MGR, Kalaignar)",
+      "reused": false,
+      "found": true,
+      "candidates": 7,
+      "pinned": true,
+      "osm": "w31726931",
+      "name": "M.G.R Memorial",
+      "name_ta": "எம்.ஜி.ஆர் நினைவிடம்",
+      "distance_m": 119,
+      "area_m2": 33162,
+      "kind": "area",
+      "lon": 80.285041,
+      "lat": 13.064588,
+      "tags": {
+        "leisure": "park"
+      },
+      "extra": [
+        {
+          "osm": "w31726933",
+          "name": "Anna Memorial",
+          "kind": "area",
+          "distance_m": 214
+        },
+        {
+          "osm": "w1080616303",
+          "name": "Muthamizh Arignar Kalaignar M. Karunanidhi Memorial",
+          "kind": "area",
+          "distance_m": 258
+        },
+        {
+          "osm": "n9904715181",
+          "name": "Puratchi Thalaivi Amma Dr. J. Jayalalithaa Memorial",
+          "kind": "point",
+          "distance_m": 142
+        }
+      ],
+      "alternatives": [
+        {
+          "osm": "w31726933",
+          "name": "Anna Memorial",
+          "d": 214
+        },
+        {
+          "osm": "w1080616303",
+          "name": "Muthamizh Arignar Kalaignar M. Karunanidhi Memorial",
+          "d": 258
+        },
+        {
+          "osm": "w964602899",
+          "name": "Dr. M. G. Ramachandran Memorial Arch",
+          "d": 376
+        },
+        {
+          "osm": "n5694124024",
+          "name": "MGR Memorial",
+          "d": 108
+        }
+      ]
+    },
+    {
+      "key": "vivekanandar_illam",
+      "title": "Vivekanandar Illam",
+      "reused": false,
+      "found": true,
+      "candidates": 6,
+      "pinned": false,
+      "osm": "w211772507",
+      "name": "Vivekanandar Illam",
+      "name_ta": "",
+      "distance_m": 144,
+      "area_m2": 5930,
+      "kind": "area",
+      "lon": 80.280271,
+      "lat": 13.049571,
+      "tags": {
+        "area": "yes",
+        "tourism": "attraction",
+        "wikidata": "Q3350092",
+        "wikipedia": "en:Vivekanandar Illam"
+      },
+      "alternatives": [
+        {
+          "osm": "w1021331583",
+          "name": "Vivekananda Park",
+          "d": 143
+        },
+        {
+          "osm": "w1021331582",
+          "name": "Vivekananda Heritage Museum",
+          "d": 139
+        },
+        {
+          "osm": "w1021331581",
+          "name": "Vivekananda Cultural Centre",
+          "d": 135
+        },
+        {
+          "osm": "n356274121",
+          "name": "Ice House stop",
+          "d": 136
+        }
+      ]
+    },
+    {
+      "key": "karl_schmidt_memorial",
+      "title": "Karl Schmidt Memorial, Elliot's Beach",
+      "reused": false,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "w379696345",
+      "name": "Kaj Schmidt Memorial",
+      "name_ta": "",
+      "distance_m": 163,
+      "area_m2": 80,
+      "kind": "area",
+      "lon": 80.272115,
+      "lat": 12.999425,
+      "tags": {
+        "building": "yes",
+        "historic": "monument",
+        "layer": "1",
+        "wikidata": "Q6372233",
+        "wikipedia": "en:Kaj Schmidt Memorial"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "chennai_airport",
+      "title": "Chennai International Airport",
+      "reused": false,
+      "found": true,
+      "candidates": 18,
+      "pinned": false,
+      "osm": "w23633604",
+      "name": "Chennai International Airport",
+      "name_ta": "சென்னை பன்னாட்டு வானூர்தி நிலையம்",
+      "distance_m": 200,
+      "area_m2": 5910635,
+      "kind": "area",
+      "lon": 80.172587,
+      "lat": 12.993374,
+      "tags": {
+        "aeroway": "aerodrome",
+        "wikidata": "Q502670",
+        "wikipedia": "en:Chennai International Airport"
+      },
+      "alternatives": [
+        {
+          "osm": "w1236481070",
+          "name": "Naval Air Enclave Meenambakkam",
+          "d": 1294
+        },
+        {
+          "osm": "w620705901",
+          "name": "Chennai International Airport Fire Station 2",
+          "d": 558
+        },
+        {
+          "osm": "w205219936",
+          "name": "Regional Meteorological Observatory, Meenambakkam",
+          "d": 1201
+        },
+        {
+          "osm": "n313443780",
+          "name": "Meenambakkam",
+          "d": 850
+        }
+      ]
+    },
+    {
+      "key": "cmbt",
+      "title": "CMBT Koyambedu",
+      "reused": false,
+      "found": true,
+      "candidates": 37,
+      "pinned": true,
+      "osm": "w31956728",
+      "name": "Chennai Mofussil Bus Terminus",
+      "name_ta": "சென்னை புறநகர் பேருந்து நிலையம்",
+      "distance_m": 377,
+      "area_m2": 131757,
+      "kind": "area",
+      "lon": 80.205634,
+      "lat": 13.065996,
+      "tags": {
+        "alt_name": "Puratchi Thalaivar Dr. MGR Bus Terminus",
+        "amenity": "bus_station",
+        "public_transport": "station",
+        "wikidata": "Q3522609",
+        "wikipedia": "en:Chennai Mofussil Bus Terminus"
+      },
+      "alternatives": [
+        {
+          "osm": "w30835048",
+          "name": "Koyambedu Water Treatment Plant",
+          "d": 617
+        },
+        {
+          "osm": "w30835037",
+          "name": "Koyambedu Flower Market",
+          "d": 785
+        },
+        {
+          "osm": "w1079915315",
+          "name": "Koyambedu Omni Bus Station",
+          "d": 790
+        },
+        {
+          "osm": "w31957160",
+          "name": "230/110/33 kV Koyambedu Substation",
+          "d": 311
+        }
+      ]
+    },
+    {
+      "key": "kilambakkam_terminus",
+      "title": "Kilambakkam bus terminus",
+      "reused": false,
+      "found": true,
+      "candidates": 17,
+      "pinned": false,
+      "osm": "r17477949",
+      "name": "Kilambakkam Bus Terminus",
+      "name_ta": "கிளாம்பாக்கம் பேருந்து முனையம்",
+      "distance_m": 690,
+      "area_m2": 183747,
+      "kind": "area",
+      "lon": 80.081509,
+      "lat": 12.872251,
+      "tags": {
+        "addr:city": "Kilambakkam",
+        "addr:district": "Chengalpattu",
+        "amenity": "bus_station",
+        "official_name": "Kalaignar Centenary Bus Terminus",
+        "operator": "Metropolitan Transport Corporation, Chennai, State Transport Corporation, Tamil Nadu",
+        "public_transport": "station",
+        "wikidata": "Q62274554",
+        "wikipedia": "en:Kilambakkam bus terminus, Chennai"
+      },
+      "alternatives": [
+        {
+          "osm": "w1065815388",
+          "name": "Kilambakkam Moffusil Terminus",
+          "d": 756
+        },
+        {
+          "osm": "r17477948",
+          "name": "Kilambakkam MTC Bus Stand",
+          "d": 404
+        },
+        {
+          "osm": "w1549722638",
+          "name": "Kilambakkam skywalk",
+          "d": 356
+        },
+        {
+          "osm": "n11822901092",
+          "name": "Kilambakkam",
+          "d": 111
+        }
+      ]
+    },
+    {
+      "key": "tidel_park",
+      "title": "Tidel Park",
+      "reused": false,
+      "found": true,
+      "candidates": 10,
+      "pinned": false,
+      "osm": "w102580572",
+      "name": "TIDEL Park Taramani",
+      "name_ta": "டைடல் பூங்கா தரமணி",
+      "distance_m": 79,
+      "area_m2": 46397,
+      "kind": "area",
+      "lon": 80.249322,
+      "lat": 12.989481,
+      "tags": {
+        "landuse": "commercial",
+        "wikidata": "Q566225",
+        "wikipedia": "en:TIDEL Park"
+      },
+      "alternatives": [
+        {
+          "osm": "w28234109",
+          "name": "TIDEL Park building 2",
+          "d": 36
+        },
+        {
+          "osm": "w28234106",
+          "name": "TIDEL Park building 1 - ELNET",
+          "d": 188
+        },
+        {
+          "osm": "n1183430763",
+          "name": "Tidel park",
+          "d": 246
+        },
+        {
+          "osm": "n9925164642",
+          "name": "Tidel Park",
+          "d": 289
+        }
+      ]
+    },
+    {
+      "key": "phoenix_marketcity",
+      "title": "Phoenix Marketcity",
+      "reused": false,
+      "found": true,
+      "candidates": 4,
+      "pinned": false,
+      "osm": "r15321422",
+      "name": "Phoenix Marketcity Chennai",
+      "name_ta": "",
+      "distance_m": 10,
+      "area_m2": 18606,
+      "kind": "area",
+      "lon": 80.216623,
+      "lat": 12.991551,
+      "tags": {
+        "addr:city": "Chennai",
+        "building": "yes",
+        "building:levels": "4",
+        "shop": "mall"
+      },
+      "alternatives": [
+        {
+          "osm": "w1132412543",
+          "name": "Phoenix Marketcity Chennai Parking",
+          "d": 95
+        },
+        {
+          "osm": "n10558996776",
+          "name": "Cromā Phoenix Marketcity",
+          "d": 13
+        },
+        {
+          "osm": "n9554098006",
+          "name": "Phoenix Mall",
+          "d": 312
+        }
+      ]
+    },
+    {
+      "key": "chennai_port",
+      "title": "Chennai Port",
+      "reused": false,
+      "found": true,
+      "candidates": 53,
+      "pinned": true,
+      "osm": "r2882852",
+      "name": "Chennai Port",
+      "name_ta": "சென்னை துறைமுகம்",
+      "distance_m": 948,
+      "area_m2": 2821915,
+      "kind": "area",
+      "lon": 80.303623,
+      "lat": 13.096423,
+      "tags": {
+        "industrial": "port",
+        "landuse": "industrial",
+        "wikidata": "Q3524002"
+      },
+      "alternatives": [
+        {
+          "osm": "w28746258",
+          "name": "Chennai Port Trust",
+          "d": 1293
+        },
+        {
+          "osm": "w892143164",
+          "name": "Chennai Port Gate 1",
+          "d": 2929
+        },
+        {
+          "osm": "w28894647",
+          "name": "Chennai Port Trust",
+          "d": 112
+        },
+        {
+          "osm": "w217978757",
+          "name": "Chennai Port Trust",
+          "d": 172
+        }
+      ]
+    },
+    {
+      "key": "kamarajar_port",
+      "title": "Kamarajar Port, Ennore",
+      "reused": false,
+      "found": true,
+      "candidates": 1,
+      "pinned": true,
+      "osm": "n1184272571",
+      "name": "Ennore Port",
+      "name_ta": "எண்ணூர் துறைமுகம்",
+      "distance_m": 747,
+      "area_m2": 0,
+      "kind": "point",
+      "lon": 80.332005,
+      "lat": 13.266464,
+      "tags": {
+        "place": "suburb"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "shore_temple",
+      "title": "Shore Temple, Mamallapuram",
+      "reused": false,
+      "found": true,
+      "candidates": 4,
+      "pinned": false,
+      "osm": "w390473765",
+      "name": "Shore Temple Complex, Mahabalipuram",
+      "name_ta": "கடற்கரை கோயில் வளாகம், மகாபலிபுரம்",
+      "distance_m": 14,
+      "area_m2": 20351,
+      "kind": "area",
+      "lon": 80.199159,
+      "lat": 12.616621,
+      "tags": {
+        "barrier": "fence",
+        "heritage": "1",
+        "historic": "archaeological_site",
+        "tourism": "attraction",
+        "wikidata": "Q1144279",
+        "wikipedia": "en:Shore Temple"
+      },
+      "alternatives": [
+        {
+          "osm": "w370135158",
+          "name": "Mamallapuram Shore Temple",
+          "d": 4
+        },
+        {
+          "osm": "w31586736",
+          "name": "Seashore Temple Road",
+          "d": 465
+        }
+      ]
+    },
+    {
+      "key": "pancha_rathas",
+      "title": "Pancha Rathas, Mamallapuram",
+      "reused": false,
+      "found": true,
+      "candidates": 10,
+      "pinned": false,
+      "osm": "w103082949",
+      "name": "Five Rathas",
+      "name_ta": "மாமல்லபுரம் இரதக் கோயில்கள்",
+      "distance_m": 95,
+      "area_m2": 4331,
+      "kind": "area",
+      "lon": 80.18959,
+      "lat": 12.608951,
+      "tags": {
+        "barrier": "fence",
+        "heritage": "1",
+        "historic": "archaeological_site",
+        "tourism": "attraction",
+        "wikidata": "Q2445615",
+        "wikipedia": "en:Pancha Rathas"
+      },
+      "alternatives": [
+        {
+          "osm": "w576022690",
+          "name": "Bhima Ratha",
+          "d": 83
+        },
+        {
+          "osm": "w576022688",
+          "name": "Dharmaraja Ratha",
+          "d": 69
+        },
+        {
+          "osm": "w576022684",
+          "name": "Arjuna Ratha",
+          "d": 95
+        },
+        {
+          "osm": "w576022679",
+          "name": "Nakula Sahadeva Ratha",
+          "d": 100
+        }
+      ]
+    },
+    {
+      "key": "arjunas_penance",
+      "title": "Arjuna's Penance, Mamallapuram",
+      "reused": false,
+      "found": true,
+      "candidates": 2,
+      "pinned": false,
+      "osm": "n353978523",
+      "name": "Arjuna's Penance",
+      "name_ta": "அர்ச்சுனன் தபசு",
+      "distance_m": 60,
+      "area_m2": 0,
+      "kind": "point",
+      "lon": 80.192697,
+      "lat": 12.617909,
+      "tags": {
+        "historic": "ruins",
+        "tourism": "attraction",
+        "wikidata": "Q1753664",
+        "wikipedia": "en:Descent of the Ganges (Mahabalipuram)"
+      },
+      "alternatives": [
+        {
+          "osm": "n5511537906",
+          "name": "Arunjas Penance Model",
+          "d": 254
+        }
+      ]
+    },
+    {
+      "key": "ekambareswarar_temple",
+      "title": "Ekambareswarar Temple, Kancheepuram",
+      "reused": false,
+      "found": true,
+      "candidates": 9,
+      "pinned": true,
+      "osm": "r5476742",
+      "name": "Ekambaranathar Temple",
+      "name_ta": "ஏகாம்பரநாதர் கோயில்",
+      "distance_m": 47,
+      "area_m2": 7975,
+      "kind": "area",
+      "lon": 79.69979,
+      "lat": 12.847288,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "religion": "hindu",
+        "wikidata": "Q3522369",
+        "wikipedia": "en:Ekambareswarar Temple (Kanchipuram)"
+      },
+      "alternatives": [
+        {
+          "osm": "w1360036665",
+          "name": "landuse residental",
+          "d": 221
+        },
+        {
+          "osm": "w100458639",
+          "name": "Ekambaranathar West Mada Street",
+          "d": 132
+        },
+        {
+          "osm": "w109340064",
+          "name": "Ekambaranathar North Mada Street",
+          "d": 134
+        },
+        {
+          "osm": "w109340061",
+          "name": "Ekambaranathar South Mada Street",
+          "d": 173
+        }
+      ]
+    },
+    {
+      "key": "kailasanathar_temple",
+      "title": "Kailasanathar Temple, Kancheepuram",
+      "reused": false,
+      "found": true,
+      "candidates": 1,
+      "pinned": false,
+      "osm": "r8388199",
+      "name": "Kailasanathar",
+      "name_ta": "கைலாசநாதர்",
+      "distance_m": 251,
+      "area_m2": 1329,
+      "kind": "area",
+      "lon": 79.689551,
+      "lat": 12.842166,
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "temple",
+        "denomination": "shaivism",
+        "historic": "yes",
+        "religion": "hindu",
+        "tourism": "attraction"
+      },
+      "alternatives": []
+    },
+    {
+      "key": "varadharaja_perumal",
+      "title": "Varadharaja Perumal Temple, Kancheepuram",
+      "reused": false,
+      "found": true,
+      "candidates": 3,
+      "pinned": false,
+      "osm": "w102270134",
+      "name": "Kanchi Varadharaja Perumal Temple",
+      "name_ta": "காஞ்சி வரதராஜப் பெருமாள் கோயில்",
+      "distance_m": 183,
+      "area_m2": 89993,
+      "kind": "area",
+      "lon": 79.725571,
+      "lat": 12.819693,
+      "tags": {
+        "amenity": "place_of_worship",
+        "denomination": "vaishnava",
+        "religion": "hindu",
+        "wikidata": "Q7915397",
+        "wikipedia": "en:Varadharaja Perumal Temple, Kanchipuram"
+      },
+      "alternatives": [
+        {
+          "osm": "n5471051611",
+          "name": "Sri Varadharaja Perumal Temple",
+          "d": 87
+        },
+        {
+          "osm": "n13167678303",
+          "name": "Varada Vinayakar",
+          "d": 588
+        }
+      ]
+    },
+    {
+      "key": "vedagiriswarar_temple",
+      "title": "Vedagiriswarar Temple, Thirukazhukundram",
+      "reused": false,
+      "found": true,
+      "candidates": 5,
+      "pinned": false,
+      "osm": "w102597180",
+      "name": "Vedhagiriswarar Temple, Thirukkazhukundram",
+      "name_ta": "வேதகிரீஸ்வரர் கோயில்",
+      "distance_m": 596,
+      "area_m2": 24679,
+      "kind": "area",
+      "lon": 80.05582,
+      "lat": 12.607228,
+      "tags": {
+        "addr:city": "Thirukazhukundram",
+        "alt_name": "Vedagiriswāmi",
+        "amenity": "place_of_worship",
+        "building": "yes",
+        "religion": "hindu"
+      },
+      "alternatives": [
+        {
+          "osm": "w247662473",
+          "name": "Thirukazhukundram",
+          "d": 838
+        },
+        {
+          "osm": "w247662473",
+          "name": "Thirukazhukundram",
+          "d": 893
+        },
+        {
+          "osm": "n367882316",
+          "name": "Thirukazhukundram",
+          "d": 944
+        },
+        {
+          "osm": "w85522894",
+          "name": "Thirukazhukundram Bypass Road",
+          "d": 1146
+        }
+      ]
+    }
+  ],
+  "missing": [],
+  "warnings": [
+    "chennai_central: w217845073 is 436 m from the expected spot (radius 400 m)",
+    "presidency_college: r14377740 is 845 m from the expected spot (radius 400 m)",
+    "ashtalakshmi_temple: w29047216 is 697 m from the expected spot (radius 600 m)"
+  ]
+}
