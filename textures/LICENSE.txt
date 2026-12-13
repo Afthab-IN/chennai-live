@@ -1,0 +1,5 @@
+ground-atlas.jpg is a 4 x 2 atlas of 512 px tiles made from these Poly Haven 1k diffuse textures (https://polyhaven.com), all CC0 (public domain):
+asphalt_02, concrete_pavement, grass_ground, dry_ground_01, red_dirt_mud_01, sand_01, concrete_pavers_02, gravel_road.
+Poly Haven assets are released under CC0 1.0: https://polyhaven.com/license
+
+wall-atlas.jpg is a 2 x 2 atlas of 512 px tiles from these Poly Haven 1k diffuse textures, also CC0: plastered_wall, worn_plaster_wall, concrete_wall_008, white_stucco.
